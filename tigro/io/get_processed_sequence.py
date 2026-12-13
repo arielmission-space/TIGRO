@@ -42,7 +42,7 @@ def get_processed_sequence(
 
         if ext == ".pkl":
             with open(fname, "rb") as fs:
-                _map, _map_ptt, _map_pttf, _map_residual, _metadata = pickle.load(fs)
+                _map, _map_ptt, _map_pttf, _map_qresidual, _metadata = pickle.load(fs)
 
         elif ext == ".h5":
             with h5py.File(fname, "r") as fs:
